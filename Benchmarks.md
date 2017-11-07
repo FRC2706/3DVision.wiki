@@ -2,6 +2,6 @@ Eventually, we'll want to buy an embedded linux board to run 3D vision on the ro
 
 
 
-| Computer  | Total RAM on the machine | RAM used by vision process | Num CPU cores and speed | Num cores used by vision process | What vision processing was it doing? |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Finlay's Windows Laptop | 12 gb |  | X @ Y GHz |  |  |
+| Computer  | Total RAM on the machine | RAM used by vision process | Num CPU cores and speed | Num cores used by vision process | What vision processing was it doing? | Frame-rate |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Finlay's Windows Laptop | 12 gb |  | X @ Y GHz |  |  | Z fps |
