@@ -1,5 +1,6 @@
 Note: either compile these yourself for your os or contact me and I will be happy to provide a compiled version for your os
-Windows:
+
+# Windows:
 Installation for Kinect
 
 disregard any driver warnings
@@ -38,7 +39,7 @@ download imdisk and run the setup then go to the command line and type
 
 imdisk -a -s 2104515b -m R: -f C:\Users\%UserName%\Desktop\.ima then windows will want you to format it and click ok note MAKE SURE that you name it R: so don’t change anything in there and it will all work this just makes a virtual disk that is actually your ram so the program can work faster
 
-Linux:
+# Linux:
 
 how to install
 
