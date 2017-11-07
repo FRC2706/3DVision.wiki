@@ -1,4 +1,8 @@
-Installation for Kinect setup with processing disregard any driver warnings
+Note: either compile these yourself for your os or contact me and I will be happy to provide a compiled version for your os
+Windows:
+Installation for Kinect
+
+disregard any driver warnings
 
 32 bit download: https://mega.nz/#!aREQHagA!eJ5kYWnvgjyttOwUfFzebXqHi6I1Wz4LoozpcTkfufc
 
@@ -33,3 +37,58 @@ IMPORTANT PART
 download imdisk and run the setup then go to the command line and type
 
 imdisk -a -s 2104515b -m R: -f C:\Users\%UserName%\Desktop\.ima then windows will want you to format it and click ok note MAKE SURE that you name it R: so don’t change anything in there and it will all work this just makes a virtual disk that is actually your ram so the program can work faster
+
+Linux:
+
+how to install
+
+open terminal
+
+execute these commands
+
+sudo apt-get install freeglut3-dev pkg-config build-essential libxmu-dev libxi-dev libusb-1.0-0-dev doxygen graphviz mono-complete
+
+mkdir -p ~/kinect
+
+cd ~/kinect
+
+git clone https://github.com/OpenNI/OpenNI.git
+
+cd OpenNI
+
+git checkout unstable
+
+cd Platform/Linux/CreateRedist
+
+./RedistMaker
+
+cd ~kinect/OpenNI/Platform/Linux/Redist/OpenNI-Bin-Dev-Linux-x64-v1.5.8.5/
+
+sudo ./install.sh
+
+cd ~/kinect
+
+git clone https://github.com/ph4m/SensorKinect.git
+
+git checkout unstable
+
+cd SensorKinect/Platform/Linux/CreateRedist
+
+./RedistMaker
+
+cd ~/kinect/SensorKinect/Platform/Linux/Redist/Sensor-Bin-Linux-x64-v5.1.2.1/
+
+sudo ./install.sh
+
+cd ~/kinect
+
+unzip OpenNI-Linux-x64-2.1.0.tar.zip
+
+tar -jxvf OpenNI-Linux-x64-2.1.0.tar.bz2 
+
+cd OpenNI-2.1.0-x64
+
+sudo ./install.sh
+
+Samples/Bin/SimpleViewer
+
